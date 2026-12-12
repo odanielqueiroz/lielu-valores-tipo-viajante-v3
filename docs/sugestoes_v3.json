@@ -1,8 +1,8 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-11",
+ "gerado_em": "2026-12-12",
  "v2_gerado_em": "2026-12-12",
- "fonte": "Tipo de Viajante V3 (China): lista V2 de 2026-12-12 + saídas da China lidas no site da Lielu em 2026-12-11",
+ "fonte": "Tipo de Viajante V3 (China): lista V2 de 2026-12-12 + saídas da China lidas no site da Lielu em 2026-12-12",
  "regras": "V3 = V2 com indução para a China. Iniciante igual à V2. Intermediário e Experiente: cartões 1 e 2 = China se combina (a mais próxima no 1, outra China no 2); se não combina, 1 = o que melhor combina e 2 = China com aviso. Cartões 3 a 6 = os da V2, na ordem da V2. Selo \"Indicado para o seu perfil\" nas Chinas dos cartões 1 e 2. Sem preço.",
  "versao_imagens": "202612112225",
  "faixas": {
