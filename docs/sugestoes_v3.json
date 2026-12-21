@@ -1,10 +1,10 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-20",
- "v2_gerado_em": "2026-12-20",
- "fonte": "Tipo de Viajante V3 (China): lista V2 de 2026-12-20 + saídas da China lidas no site da Lielu em 2026-12-20",
+ "gerado_em": "2026-12-21",
+ "v2_gerado_em": "2026-12-21",
+ "fonte": "Tipo de Viajante V3 (China): lista V2 de 2026-12-21 + saídas da China lidas no site da Lielu em 2026-12-21",
  "regras": "V3 = V2 com indução para a China. Iniciante igual à V2. Intermediário e Experiente: cartões 1 e 2 = China se combina (a mais próxima no 1, outra China no 2); se não combina, 1 = o que melhor combina e 2 = China com aviso. Cartões 3 a 6 = os da V2, na ordem da V2. Selo \"Indicado para o seu perfil\" nas Chinas dos cartões 1 e 2. Sem preço.",
- "versao_imagens": "202612201117",
+ "versao_imagens": "202612211448",
  "faixas": {
   "T-INI": [
    "Até R$ 20 mil",
@@ -84,17 +84,6 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 792,
-     "roteiro": "Carnaval em Veneza",
-     "saida": "03/fev/2027",
-     "dias": 12,
-     "selo": "Lançamento",
-     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
-     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
-     "paises": "Itália",
-     "fora_do_pedido": false
-    },
-    {
      "id_site": 879,
      "roteiro": "Itália Clássica",
      "saida": "09/abr/2027",
@@ -115,6 +104,18 @@
      "nome_site": "Encantos da Itália",
      "link": "https://lieluturismo.com.br/italia-do-norte-19abr2027/",
      "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período que você escolheu"
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
      "fora_do_pedido": true,
      "aviso": "Saída próxima ao período que você escolheu"
     }
@@ -628,18 +629,6 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 792,
-     "roteiro": "Carnaval em Veneza",
-     "saida": "03/fev/2027",
-     "dias": 12,
-     "selo": "Lançamento",
-     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
-     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
-     "paises": "Itália",
-     "fora_do_pedido": true,
-     "aviso": "Um pouco acima da faixa que você escolheu"
-    },
-    {
      "id_site": 881,
      "roteiro": "6 países",
      "saida": "07/abr/2027",
@@ -650,6 +639,18 @@
      "paises": "Alemanha, Áustria, França, Itália, Liechtenstein e Suíça",
      "fora_do_pedido": true,
      "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 891,
+     "roteiro": "Turquia com Chios e Bodrum",
+     "saida": "13/abr/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios incluindo Bodrum",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-13abr2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
     }
    ]
   },
@@ -683,17 +684,6 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 792,
-     "roteiro": "Carnaval em Veneza",
-     "saida": "03/fev/2027",
-     "dias": 12,
-     "selo": "Lançamento",
-     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
-     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
-     "paises": "Itália",
-     "fora_do_pedido": false
-    },
-    {
      "id_site": 875,
      "roteiro": "Keukenhof",
      "saida": "18/abr/2027",
@@ -724,6 +714,18 @@
      "nome_site": "Encantos da Itália",
      "link": "https://lieluturismo.com.br/encantos-da-italia-08mai2027/",
      "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
+    },
+    {
+     "id_site": 891,
+     "roteiro": "Turquia com Chios e Bodrum",
+     "saida": "13/abr/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios incluindo Bodrum",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-13abr2027/",
+     "paises": "Grécia e Turquia",
      "fora_do_pedido": true,
      "aviso": "Um pouco abaixo da faixa que você escolheu"
     }
@@ -1015,18 +1017,6 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 792,
-     "roteiro": "Carnaval em Veneza",
-     "saida": "03/fev/2027",
-     "dias": 12,
-     "selo": "Lançamento",
-     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
-     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
-     "paises": "Itália",
-     "fora_do_pedido": true,
-     "aviso": "Um pouco abaixo da faixa que você escolheu"
-    },
-    {
      "id_site": 929,
      "roteiro": "Encantos da Itália",
      "saida": "08/mai/2027",
@@ -1035,6 +1025,18 @@
      "nome_site": "Encantos da Itália",
      "link": "https://lieluturismo.com.br/encantos-da-italia-08mai2027/",
      "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
+    },
+    {
+     "id_site": 891,
+     "roteiro": "Turquia com Chios e Bodrum",
+     "saida": "13/abr/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios incluindo Bodrum",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-13abr2027/",
+     "paises": "Grécia e Turquia",
      "fora_do_pedido": true,
      "aviso": "Um pouco abaixo da faixa que você escolheu"
     }
@@ -1102,14 +1104,14 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 792,
-     "roteiro": "Carnaval em Veneza",
-     "saida": "03/fev/2027",
-     "dias": 12,
-     "selo": "Lançamento",
-     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
-     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
-     "paises": "Itália",
+     "id_site": 909,
+     "roteiro": "China Continental",
+     "saida": "16/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "China Continental – Grande Muralha, Guerreiros de Terracota e Tradições Shaolin (Iniciando por Pequim)",
+     "link": "https://lieluturismo.com.br/china-continental-16mar2027/",
+     "paises": "China",
      "fora_do_pedido": false
     }
    ]
@@ -1269,6 +1271,28 @@
    "periodo": "Out–Dez/27",
    "cards": [
     {
+     "id_site": 962,
+     "roteiro": "China Exuberante (Flauta de Junco)",
+     "saida": "23/out/2027",
+     "dias": 20,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "China Exuberante com Caverna da Flauta de Junco",
+     "link": "https://lieluturismo.com.br/china-exuberante-out2027/",
+     "paises": "China",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 961,
+     "roteiro": "China Novos Encantos e Tesouros (Leshan)",
+     "saida": "29/out/2027",
+     "dias": 21,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "China - Novos Encantos e Tesouros com Leshan, Pandas, Montanhas de Avatar e Cidades do Futuro",
+     "link": "https://lieluturismo.com.br/china-novos-encantos-out2027/",
+     "paises": "China",
+     "fora_do_pedido": false
+    },
+    {
      "id_site": 861,
      "roteiro": "Europa do Leste",
      "saida": "08/mar/2027",
@@ -1279,18 +1303,6 @@
      "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
      "fora_do_pedido": true,
      "aviso": "Saída fora do período que você escolheu"
-    },
-    {
-     "id_site": 829,
-     "roteiro": "China Novos Encantos e Tesouros (Leshan)",
-     "saida": "21/set/2027",
-     "dias": 21,
-     "selo": "Indicado para o seu perfil",
-     "nome_site": "China Novos Encantos e Tesouros com Leshan e Zhujiajiao",
-     "link": "https://lieluturismo.com.br/china-novos-encantos-set2027/",
-     "paises": "China",
-     "fora_do_pedido": true,
-     "aviso": "Saída próxima ao período"
     },
     {
      "id_site": 825,
@@ -1324,18 +1336,6 @@
      "selo": null,
      "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
      "link": "https://lieluturismo.com.br/italia-classica-ago2027/",
-     "paises": "Itália",
-     "fora_do_pedido": true,
-     "aviso": "Saída próxima ao período que você escolheu"
-    },
-    {
-     "id_site": 937,
-     "roteiro": "Belezas do Sul da Itália",
-     "saida": "11/ago/2027",
-     "dias": 11,
-     "selo": null,
-     "nome_site": "Belezas do Sul da Itália – Costa Amalfitana, Capri, Puglia e muito mais",
-     "link": "https://lieluturismo.com.br/italia-do-sul-ago2027/",
      "paises": "Itália",
      "fora_do_pedido": true,
      "aviso": "Saída próxima ao período que você escolheu"
@@ -1697,17 +1697,6 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 792,
-     "roteiro": "Carnaval em Veneza",
-     "saida": "03/fev/2027",
-     "dias": 12,
-     "selo": "Lançamento",
-     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
-     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
-     "paises": "Itália",
-     "fora_do_pedido": false
-    },
-    {
      "id_site": 875,
      "roteiro": "Keukenhof",
      "saida": "18/abr/2027",
@@ -1716,6 +1705,17 @@
      "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
      "link": "https://lieluturismo.com.br/keukenhof-18abr2027/",
      "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 881,
+     "roteiro": "6 países",
+     "saida": "07/abr/2027",
+     "dias": 17,
+     "selo": null,
+     "nome_site": "6 países - Os Encantos dos Alpes Europeus",
+     "link": "https://lieluturismo.com.br/6paises-abr2027/",
+     "paises": "Alemanha, Áustria, França, Itália, Liechtenstein e Suíça",
      "fora_do_pedido": false
     }
    ]
